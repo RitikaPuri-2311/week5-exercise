@@ -1,0 +1,30 @@
+[
+    {
+        "movie_id": 1,
+        "title": "Interstellar",
+        "genre": "Sci-Fi",
+        "rating": 9.0,
+        "watched": false
+    },
+    {
+        "movie_id": 2,
+        "title": "Dune",
+        "genre": "Sci-Fi",
+        "rating": 8.5,
+        "watched": false
+    },
+    {
+        "movie_id": 3,
+        "title": "Titanic",
+        "genre": "Romance",
+        "rating": 7.5,
+        "watched": false
+    },
+    {
+        "movie_id": 4,
+        "title": "Inception",
+        "genre": "Thriller",
+        "rating": 9.2,
+        "watched": true
+    }
+]
